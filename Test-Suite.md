@@ -22,16 +22,15 @@
 
 ## Drone flight planning
 ### Scenario - Successful  flight plan map image point insertion
-* **Given** the application is loaded
-* **And** the map image is displayed in the main panel
-* **And** the left side panel displays all registered flight plans
+* **Given** Given the web application launch is complete
+* **And** the Create a new Flight Plan button is clicked
 * **When** the main panel is clicked
 * **Then** the first flight plan point is inserted to the clicked location
 * **And** the flight plan is saved automatically
 
 ### Scenario - Map image fails to display for  flight plan point insertion
 * **Given** the application is loaded
-* **And** the map image is  not displayed in the main panel
+* **And** the map image is not displayed in the main panel
 * **And** the left side panel displays all registered flight plans
 * **When** the main panel is clicked
 * **Then** the first flight plan point is not inserted to the clicked location
