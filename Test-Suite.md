@@ -52,5 +52,8 @@
 *
 ### Scenario - Saved flight plan display
 *
+### Scenario - Successful flight plan web app launch
+* **Given** the web application is launched
+* **Then** the elements of the initial web page are loaded
 ...
 
